@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/dp_48"
+    tools:background="#EFF2F8">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_english"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:lines="1"
+        android:paddingStart="@dimen/dp_24"
+        android:paddingTop="@dimen/dp_12"
+        android:paddingEnd="@dimen/dp_24"
+        android:paddingBottom="@dimen/dp_12"
+        android:textColor="#B7C0C8"
+        android:textSize="@dimen/sp_26"
+        android:textStyle="bold"
+        app:autoSizeMaxTextSize="@dimen/sp_26"
+        app:autoSizeMinTextSize="@dimen/sp_11"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Basic addition" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_card"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_48"
+        android:paddingTop="@dimen/dp_56"
+        android:paddingBottom="@dimen/dp_30"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title"
+        app:layout_constraintWidth_percent="0.944"
+        tools:background="@drawable/shape_math_set_layout_bg">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_v_50"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.5" />
+
+        <Space
+            android:id="@+id/space_tv_unlock_top"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_8"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_unlock"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_50"
+            android:layout_marginTop="@dimen/dp_16"
+            android:background="@drawable/shape_guide_accent_bt_bg"
+            android:gravity="center"
+            android:lines="1"
+            android:paddingStart="@dimen/dp_12"
+            android:paddingTop="@dimen/dp_4"
+            android:paddingEnd="@dimen/dp_12"
+            android:paddingBottom="@dimen/dp_4"
+            android:text="@string/unlock_level"
+            android:textColor="#F3F5F9"
+            android:textSize="@dimen/sp_20"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:autoSizeMaxTextSize="@dimen/sp_20"
+            app:autoSizeMinTextSize="@dimen/sp_11"
+            app:autoSizeTextType="uniform"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/space_tv_unlock_top"
+            app:layout_constraintWidth_percent="0.74"
+            tools:visibility="gone" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/dp_22"
+            android:background="@drawable/shape_math_group_off_bg"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="1"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_46"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toStartOf="@id/gl_v_50"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_unlock"
+            app:layout_constraintWidth_percent="0.23" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_group_1_finished_times"
+            android:layout_width="@dimen/dp_34"
+            android:layout_height="@dimen/dp_26"
+            android:layout_marginBottom="-18dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toTopOf="@id/tv_group_1"
+            app:layout_constraintEnd_toEndOf="@id/tv_group_1"
+            app:layout_constraintStart_toStartOf="@id/tv_group_1"
+            app:srcCompat="@drawable/vector_ic_crown" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_1_finished_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/font_num"
+            android:includeFontPadding="false"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_12"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/iv_group_1_finished_times"
+            app:layout_constraintEnd_toEndOf="@id/iv_group_1_finished_times"
+            app:layout_constraintStart_toStartOf="@id/iv_group_1_finished_times"
+            app:layout_constraintTop_toTopOf="@id/iv_group_1_finished_times"
+            app:layout_constraintVertical_bias="0.8"
+            tools:text="5" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_1_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="#B7C0C8"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/gl_v_50"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_group_1"
+            tools:text="Adding 1" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/shape_math_group_off_bg"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="2"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_46"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/gl_v_50"
+            app:layout_constraintTop_toTopOf="@id/tv_group_1"
+            app:layout_constraintWidth_percent="0.23" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_group_2_finished_times"
+            android:layout_width="@dimen/dp_34"
+            android:layout_height="@dimen/dp_26"
+            android:layout_marginBottom="-18dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toTopOf="@id/tv_group_2"
+            app:layout_constraintEnd_toEndOf="@id/tv_group_2"
+            app:layout_constraintStart_toStartOf="@id/tv_group_2"
+            app:srcCompat="@drawable/vector_ic_crown" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_2_finished_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/font_num"
+            android:includeFontPadding="false"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_12"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/iv_group_2_finished_times"
+            app:layout_constraintEnd_toEndOf="@id/iv_group_2_finished_times"
+            app:layout_constraintStart_toStartOf="@id/iv_group_2_finished_times"
+            app:layout_constraintTop_toTopOf="@id/iv_group_2_finished_times"
+            app:layout_constraintVertical_bias="0.8"
+            tools:text="1" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_2_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="#B7C0C8"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/gl_v_50"
+            app:layout_constraintTop_toBottomOf="@id/tv_group_2"
+            tools:text="Adding 2" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_3"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/dp_30"
+            android:background="@drawable/shape_math_group_off_bg"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="3"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_46"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toStartOf="@id/gl_v_50"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_group_1_name"
+            app:layout_constraintWidth_percent="0.23" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_group_3_finished_times"
+            android:layout_width="@dimen/dp_34"
+            android:layout_height="@dimen/dp_26"
+            android:layout_marginBottom="-18dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toTopOf="@id/tv_group_3"
+            app:layout_constraintEnd_toEndOf="@id/tv_group_3"
+            app:layout_constraintStart_toStartOf="@id/tv_group_3"
+            app:srcCompat="@drawable/vector_ic_crown" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_3_finished_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/font_num"
+            android:includeFontPadding="false"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_12"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/iv_group_3_finished_times"
+            app:layout_constraintEnd_toEndOf="@id/iv_group_3_finished_times"
+            app:layout_constraintStart_toStartOf="@id/iv_group_3_finished_times"
+            app:layout_constraintTop_toTopOf="@id/iv_group_3_finished_times"
+            app:layout_constraintVertical_bias="0.8"
+            tools:text="5" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_3_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="#B7C0C8"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/gl_v_50"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_group_3"
+            tools:text="Adding 1" />
+
+        <!-- group 4 -->
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_4"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/shape_math_group_off_bg"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="4"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_46"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/gl_v_50"
+            app:layout_constraintTop_toTopOf="@id/tv_group_3"
+            app:layout_constraintWidth_percent="0.23" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_group_4_finished_times"
+            android:layout_width="@dimen/dp_34"
+            android:layout_height="@dimen/dp_26"
+            android:layout_marginBottom="-18dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toTopOf="@id/tv_group_4"
+            app:layout_constraintEnd_toEndOf="@id/tv_group_4"
+            app:layout_constraintStart_toStartOf="@id/tv_group_4"
+            app:srcCompat="@drawable/vector_ic_crown" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_4_finished_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:elevation="@dimen/dp_18"
+            android:fontFamily="@font/font_num"
+            android:includeFontPadding="false"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_12"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/iv_group_4_finished_times"
+            app:layout_constraintEnd_toEndOf="@id/iv_group_4_finished_times"
+            app:layout_constraintStart_toStartOf="@id/iv_group_4_finished_times"
+            app:layout_constraintTop_toTopOf="@id/iv_group_4_finished_times"
+            app:layout_constraintVertical_bias="0.8"
+            tools:text="1" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_4_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="#B7C0C8"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/gl_v_50"
+            app:layout_constraintTop_toBottomOf="@id/tv_group_4"
+            tools:text="Adding 2" />
+
+        <!-- group 5 -->
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_5"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/dp_30"
+            android:background="@drawable/shape_math_group_off_bg"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="5"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_46"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toStartOf="@id/gl_v_50"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_group_3_name"
+            app:layout_constraintWidth_percent="0.23" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_group_5_finished_times"
+            android:layout_width="@dimen/dp_34"
+            android:layout_height="@dimen/dp_26"
+            android:layout_marginBottom="-18dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toTopOf="@id/tv_group_5"
+            app:layout_constraintEnd_toEndOf="@id/tv_group_5"
+            app:layout_constraintStart_toStartOf="@id/tv_group_5"
+            app:srcCompat="@drawable/vector_ic_crown" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_5_finished_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/font_num"
+            android:includeFontPadding="false"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_12"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/iv_group_5_finished_times"
+            app:layout_constraintEnd_toEndOf="@id/iv_group_5_finished_times"
+            app:layout_constraintStart_toStartOf="@id/iv_group_5_finished_times"
+            app:layout_constraintTop_toTopOf="@id/iv_group_5_finished_times"
+            app:layout_constraintVertical_bias="0.8"
+            tools:text="5" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_group_5_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="#B7C0C8"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/gl_v_50"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_group_5"
+            tools:text="Adding 1" />
+
+        <!-- group review -->
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_review"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/shape_math_group_off_bg"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/gl_v_50"
+            app:layout_constraintTop_toTopOf="@id/tv_group_5"
+            app:layout_constraintWidth_percent="0.23"
+            app:srcCompat="@drawable/vector_ic_review_lock" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_group_review_crown"
+            android:layout_width="@dimen/dp_34"
+            android:layout_height="@dimen/dp_26"
+            android:layout_marginBottom="-18dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toTopOf="@id/iv_review"
+            app:layout_constraintEnd_toEndOf="@id/iv_review"
+            app:layout_constraintStart_toStartOf="@id/iv_review"
+            app:srcCompat="@drawable/vector_ic_crown" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_review_finished_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:elevation="@dimen/dp_18"
+            android:fontFamily="@font/font_num"
+            android:includeFontPadding="false"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_12"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/iv_group_review_crown"
+            app:layout_constraintEnd_toEndOf="@id/iv_group_review_crown"
+            app:layout_constraintStart_toStartOf="@id/iv_group_review_crown"
+            app:layout_constraintTop_toTopOf="@id/iv_group_review_crown"
+            app:layout_constraintVertical_bias="0.8"
+            tools:text="1" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_review_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="#B7C0C8"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/gl_v_50"
+            app:layout_constraintTop_toBottomOf="@id/iv_review"
+            tools:text="Adding 2" />
+
+        <!-- trophy -->
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_trophy"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/dp_24"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_group_5_name"
+            app:layout_constraintWidth_percent="0.23"
+            app:srcCompat="@drawable/vector_ic_trophy_on" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_trophy_finished_times"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_26"
+            android:layout_marginBottom="-14dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toTopOf="@id/iv_trophy"
+            app:layout_constraintEnd_toEndOf="@id/iv_trophy"
+            app:layout_constraintStart_toStartOf="@id/iv_trophy"
+            app:srcCompat="@drawable/vector_ic_trophy_crown" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_trophy_finished_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/font_num"
+            android:includeFontPadding="false"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/sp_12"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/iv_trophy_finished_times"
+            app:layout_constraintEnd_toEndOf="@id/iv_trophy_finished_times"
+            app:layout_constraintStart_toStartOf="@id/iv_trophy_finished_times"
+            app:layout_constraintTop_toTopOf="@id/iv_trophy_finished_times"
+            app:layout_constraintVertical_bias="0.8"
+            tools:text="5" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_trophy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_8"
+            android:fontFamily="@font/font_num"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/go_up"
+            android:textColor="#B7C0C8"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/iv_trophy"
+            app:layout_constraintWidth_percent="0.45" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_set_icon"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/shape_math_set_icon_bg"
+        android:elevation="@dimen/dp_4"
+        android:padding="@dimen/dp_8"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title"
+        app:layout_constraintWidth_percent="0.3"
+        app:srcCompat="@drawable/vector_ic_math_set_on_1" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_set_index"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:elevation="@dimen/dp_6"
+        android:fontFamily="@font/font_num"
+        android:includeFontPadding="false"
+        android:textColor="#FFFFFF"
+        android:textSize="@dimen/sp_20"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/iv_set_icon"
+        app:layout_constraintEnd_toEndOf="@id/iv_set_icon"
+        app:layout_constraintHorizontal_bias="0.68"
+        app:layout_constraintStart_toStartOf="@id/iv_set_icon"
+        app:layout_constraintTop_toTopOf="@id/iv_set_icon"
+        app:layout_constraintVertical_bias="0.18"
+        tools:text="1" />
+
+    <!-- 保留原 view_bg id 防止旧代码引用报编译错（建议后续直接用 cl_card） -->
+    <View
+        android:id="@+id/view_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/cl_card"
+        app:layout_constraintStart_toStartOf="@id/cl_card"
+        app:layout_constraintTop_toTopOf="@id/cl_card" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

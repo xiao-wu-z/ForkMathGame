@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#36CD6B</color>
+
+    <color name="white">#FFFFFF</color>
+
+    <!--GDPR弹窗按钮颜色-->
+
+    <!--以下色值区分版本-->
+    <color name="splash_status_bar_color">#A3A3A3</color>
+    <color name="tab_progress_status_bar_color">#A3A3A3</color>
+    <color name="tab_achieve_status_bar_color">#A3A3A3</color>
+</resources>

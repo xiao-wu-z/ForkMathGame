@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_pre"
+        android:layout_width="@dimen/dp_42"
+        android:layout_height="@dimen/dp_42"
+        android:padding="@dimen/dp_9"
+        android:background="?attr/selectableItemBackground"
+        android:layout_marginStart="@dimen/dp_8"
+        app:srcCompat="@drawable/vector_ic_to_pre_on"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tv_month_name"
+        app:layout_constraintBottom_toTopOf="@id/tv_day_1"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_month_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_8"
+        android:layout_marginEnd="@dimen/dp_8"
+        android:fontFamily="@font/font_english"
+        android:gravity="center"
+        android:textColor="#CC344356"
+        android:textSize="@dimen/sp_18"
+        app:layout_constraintStart_toEndOf="@id/iv_pre"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/iv_next"
+        app:layout_constraintBottom_toTopOf="@id/tv_day_1"
+        tools:text="Jan 2026"/>
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_next"
+        android:layout_width="@dimen/dp_42"
+        android:layout_height="@dimen/dp_42"
+        android:layout_marginEnd="@dimen/dp_8"
+        android:padding="@dimen/dp_9"
+        app:srcCompat="@drawable/vector_ic_to_next_off"
+        android:background="?attr/selectableItemBackground"
+        app:layout_constraintStart_toEndOf="@id/tv_month_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/tv_day_1"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_day_1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_60"
+        android:fontFamily="@font/font_english"
+        android:text="@string/bed_sunday"
+        android:textSize="@dimen/sp_13"
+        android:textColor="#CC344356"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tv_day_2"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_day_2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_english"
+        android:text="@string/bed_monday"
+        android:textSize="@dimen/sp_13"
+        android:textColor="#CC344356"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="@id/tv_day_1"
+        app:layout_constraintStart_toEndOf="@id/tv_day_1"
+        app:layout_constraintEnd_toStartOf="@id/tv_day_3"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_day_3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_english"
+        android:text="@string/bed_tuesday"
+        android:textSize="@dimen/sp_13"
+        android:textColor="#CC344356"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="@id/tv_day_1"
+        app:layout_constraintStart_toEndOf="@id/tv_day_2"
+        app:layout_constraintEnd_toStartOf="@id/tv_day_4"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_day_4"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_english"
+        android:text="@string/bed_wednesday"
+        android:textSize="@dimen/sp_13"
+        android:textColor="#CC344356"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="@id/tv_day_1"
+        app:layout_constraintStart_toEndOf="@id/tv_day_3"
+        app:layout_constraintEnd_toStartOf="@id/tv_day_5"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_day_5"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_english"
+        android:text="@string/bed_tuesday"
+        android:textSize="@dimen/sp_13"
+        android:textColor="#CC344356"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="@id/tv_day_1"
+        app:layout_constraintStart_toEndOf="@id/tv_day_4"
+        app:layout_constraintEnd_toStartOf="@id/tv_day_6"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_day_6"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_english"
+        android:text="@string/bed_friday"
+        android:textSize="@dimen/sp_13"
+        android:textColor="#CC344356"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="@id/tv_day_1"
+        app:layout_constraintStart_toEndOf="@id/tv_day_5"
+        app:layout_constraintEnd_toStartOf="@id/tv_day_7"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_day_7"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_english"
+        android:text="@string/bed_saturday"
+        android:textSize="@dimen/sp_13"
+        android:textColor="#CC344356"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="@id/tv_day_1"
+        app:layout_constraintStart_toEndOf="@id/tv_day_6"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rcv_days"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_8"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        app:layout_constraintHorizontal_bias="0.0"
+        android:paddingStart="@dimen/dp_4"
+        android:paddingEnd="@dimen/dp_4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_day_1" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

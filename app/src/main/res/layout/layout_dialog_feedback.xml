@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_round_rect_dialog_bg"
+    tools:layout_width="@dimen/dp_300">
+
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/et_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_24"
+        android:layout_marginEnd="@dimen/dp_16"
+        android:gravity="start|top"
+        android:hint="@string/feedback_or_suggestion"
+        android:minHeight="@dimen/dp_165"
+        android:textColor="#2E2F30"
+        android:textColorHint="#858E99"
+        android:textSize="@dimen/sp_16"
+        app:layout_constraintWidth_percent="0.8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_bt_positive"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_50"
+        android:layout_marginEnd="@dimen/dp_8"
+        android:paddingStart="@dimen/dp_8"
+        android:paddingEnd="@dimen/dp_8"
+        android:alpha="0.5"
+        android:background="?attr/selectableItemBackground"
+        android:fontFamily="@font/font_english"
+        android:text="@string/five_stars_submit"
+        android:textSize="@dimen/sp_15"
+        android:textColor="#36CD6B"
+        android:gravity="center"
+        android:minWidth="@dimen/dp_75"
+        app:layout_constraintTop_toBottomOf="@id/et_content"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_bt_negative"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_50"
+        android:paddingStart="@dimen/dp_8"
+        android:paddingEnd="@dimen/dp_8"
+        android:layout_marginEnd="@dimen/dp_4"
+        android:fontFamily="@font/font_english"
+        android:text="@string/cancel"
+        android:textColor="#36CD6B"
+        android:textSize="@dimen/sp_15"
+        android:gravity="center"
+        android:minWidth="@dimen/dp_75"
+        app:layout_constraintEnd_toStartOf="@id/tv_bt_positive"
+        app:layout_constraintTop_toBottomOf="@id/et_content"/>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_8"
+        android:layout_below="@id/tv_bt_positive"
+        app:layout_constraintTop_toBottomOf="@id/tv_bt_positive" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

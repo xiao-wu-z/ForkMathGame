@@ -1,0 +1,7 @@
+<resources>
+    <string name="debug_long_text" translatable="false">long long long long long long long long long long long long long long long long long end</string>
+    <string name="am" translatable="false">am</string>
+    <string name="pm" translatable="false">pm</string>
+    <string name="level_x" translatable="false">Lv.%s</string>
+    <string name="question_mark" translatable="false">\?</string>
+</resources>

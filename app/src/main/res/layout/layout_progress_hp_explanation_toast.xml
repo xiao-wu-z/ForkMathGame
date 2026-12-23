@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_full_hp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_bg_progress_hp_explanation_toast"
+        android:paddingBottom="@dimen/dp_32">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_full_heart"
+            android:layout_width="@dimen/dp_72"
+            android:layout_height="@dimen/dp_72"
+            android:layout_marginTop="@dimen/dp_20"
+            app:srcCompat="@drawable/vector_ic_heart_available"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_full_heart_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_8"
+            android:fontFamily="@font/font_english"
+            android:text="@string/you_have_full_hearts"
+            android:textColor="#2E2F30"
+            android:textSize="@dimen/sp_16"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            app:layout_constraintTop_toBottomOf="@id/iv_full_heart"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintWidth_percent="0.7"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_full_heart_hint"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_4"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/go_ahead_and_start_today_s_challenge"
+            android:textColor="#858E99"
+            android:textSize="@dimen/sp_13"
+            app:layout_constraintTop_toBottomOf="@id/tv_full_heart_title"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintWidth_percent="0.8"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_left_hp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_bg_progress_hp_explanation_toast"
+        android:paddingBottom="@dimen/dp_32"
+        tools:visibility="visible">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_heart_left_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_20"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/you_have_full_hearts"
+            android:textColor="#2E2F30"
+            android:textSize="@dimen/sp_16"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.7" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_heart_left_hint"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_4"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/next_heart_in_x"
+            android:textColor="#858E99"
+            android:textSize="@dimen/sp_13"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_heart_left_title"
+            app:layout_constraintWidth_percent="0.8" />
+
+        <View
+            android:id="@+id/view_bg_review"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_170"
+            android:layout_marginTop="@dimen/dp_40"
+            android:background="@drawable/shape_bg_answer_get_hp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_heart_left_hint"
+            app:layout_constraintWidth_percent="0.72" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_review"
+            android:layout_width="@dimen/dp_60"
+            android:layout_height="@dimen/dp_60"
+            app:layout_constraintBottom_toTopOf="@id/tv_review_add_heart"
+            app:layout_constraintEnd_toEndOf="@id/view_bg_review"
+            app:layout_constraintStart_toStartOf="@id/view_bg_review"
+            app:layout_constraintTop_toTopOf="@id/view_bg_review"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:srcCompat="@drawable/pic_ic_review" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_review_add_heart"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/add_1_heart"
+            android:textColor="#858E99"
+            android:textSize="@dimen/sp_15"
+            app:layout_constraintBottom_toTopOf="@id/tv_review"
+            app:layout_constraintEnd_toEndOf="@id/view_bg_review"
+            app:layout_constraintStart_toStartOf="@id/view_bg_review"
+            app:layout_constraintTop_toBottomOf="@id/iv_review" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_review"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/review"
+            android:textColor="#2E2F30"
+            android:textSize="@dimen/sp_15"
+            app:layout_constraintBottom_toBottomOf="@id/view_bg_review"
+            app:layout_constraintEnd_toEndOf="@id/view_bg_review"
+            app:layout_constraintStart_toStartOf="@id/view_bg_review"
+            app:layout_constraintTop_toBottomOf="@id/tv_review_add_heart" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

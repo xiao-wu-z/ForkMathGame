@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:background="#0f000000">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_bottom_dialog_bg"
+        android:paddingTop="@dimen/dp_38"
+        app:layout_constraintTop_toBottomOf="@id/space_anchor">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_48"
+            android:layout_marginEnd="@dimen/dp_48"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:text="@string/when_play_again"
+            android:textColor="#111111"
+            android:textSize="@dimen/sp_20"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.example.forkmathgame.view.npv.NumberPickerView
+            android:id="@+id/npv_hour"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginEnd="@dimen/dp_18"
+            app:layout_constraintEnd_toStartOf="@id/npv_minute"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_text"
+            app:npv_DividerColor="#36CD6B"
+            app:npv_DividerHeight="@dimen/dp_2"
+            app:npv_ItemPaddingHorizontal="@dimen/dp_7"
+            app:npv_ItemPaddingVertical="@dimen/dp_11"
+            app:npv_ShowCount="5"
+            app:npv_TextColorNormal="#B7C0C8"
+            app:npv_TextColorSelected="#344356"
+            app:npv_TextSizeNormal="@dimen/sp_17"
+            app:npv_TextSizeSelected="@dimen/sp_19" />
+
+        <com.example.forkmathgame.view.npv.NumberPickerView
+            android:id="@+id/npv_minute"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toStartOf="@id/npv_am_pm"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toEndOf="@id/npv_hour"
+            app:layout_constraintTop_toTopOf="@id/npv_hour"
+            app:layout_goneMarginEnd="@dimen/dp_24"
+            app:npv_DividerColor="#36CD6B"
+            app:npv_DividerHeight="@dimen/dp_2"
+            app:npv_ItemPaddingHorizontal="@dimen/dp_7"
+            app:npv_ItemPaddingVertical="@dimen/dp_11"
+            app:npv_ShowCount="5"
+            app:npv_TextColorNormal="#B7C0C8"
+            app:npv_TextColorSelected="#344356"
+            app:npv_TextSizeNormal="@dimen/sp_17"
+            app:npv_TextSizeSelected="@dimen/sp_19" />
+
+        <com.example.forkmathgame.view.npv.NumberPickerView
+            android:id="@+id/npv_am_pm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_18"
+            app:layout_constraintBottom_toBottomOf="@id/npv_hour"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/npv_minute"
+            app:layout_constraintTop_toTopOf="@id/npv_hour"
+            app:npv_DividerColor="#36CD6B"
+            app:npv_DividerHeight="@dimen/dp_2"
+            app:npv_ItemPaddingHorizontal="@dimen/dp_7"
+            app:npv_ItemPaddingVertical="@dimen/dp_11"
+            app:npv_ShowCount="5"
+            app:npv_TextColorNormal="#B7C0C8"
+            app:npv_TextColorSelected="#344356"
+            app:npv_TextSizeNormal="@dimen/sp_17"
+            app:npv_TextSizeSelected="@dimen/sp_19" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_bt_done"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_60"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:layout_marginBottom="@dimen/dp_24"
+            android:background="@drawable/shape_accent_bt_bg"
+            android:gravity="center"
+            android:paddingStart="@dimen/dp_12"
+            android:paddingTop="@dimen/dp_4"
+            android:paddingEnd="@dimen/dp_12"
+            android:paddingBottom="@dimen/dp_4"
+            android:text="@string/done"
+            android:textColor="#F3F5F9"
+            android:textSize="@dimen/sp_20"
+            android:textStyle="bold"
+            app:autoSizeMaxTextSize="@dimen/sp_20"
+            app:autoSizeMinTextSize="@dimen/sp_11"
+            app:autoSizeTextType="uniform"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/npv_hour"
+            app:layout_constraintWidth_percent="0.7" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_bt_skip"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_4"
+            android:layout_marginEnd="@dimen/dp_4"
+            android:background="?attr/selectableItemBackground"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingStart="@dimen/dp_4"
+            android:paddingTop="@dimen/dp_8"
+            android:paddingEnd="@dimen/dp_4"
+            android:paddingBottom="@dimen/dp_8"
+            android:text="@string/skip"
+            android:textColor="#344356"
+            android:textSize="@dimen/sp_20"
+            android:textStyle="bold"
+            app:autoSizeMaxTextSize="@dimen/sp_20"
+            app:autoSizeMinTextSize="@dimen/sp_11"
+            app:autoSizeTextType="uniform"
+            app:layout_constraintBottom_toBottomOf="@id/tv_bt_done"
+            app:layout_constraintEnd_toStartOf="@id/tv_bt_done"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tv_bt_done" />
+
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_18"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_bt_done" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.example.forkmathgame.view.AnimImageView
+        android:id="@+id/aiv_top"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="260:184"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.4"
+        app:srcCompat="@drawable/pic_anim_bottom_dialog_dog_open_eyes" />
+
+    <Space
+        android:id="@+id/space_anchor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/aiv_top"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/aiv_top"
+        app:layout_constraintVertical_bias="0.878" />
+</androidx.constraintlayout.widget.ConstraintLayout>

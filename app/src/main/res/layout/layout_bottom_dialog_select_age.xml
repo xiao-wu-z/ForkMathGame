@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:background="#0f000000">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_bottom_dialog_bg"
+        android:paddingTop="@dimen/dp_38"
+        app:layout_constraintTop_toBottomOf="@id/space_anchor">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_48"
+            android:layout_marginEnd="@dimen/dp_48"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:text="@string/how_old"
+            android:textColor="#111111"
+            android:textSize="@dimen/sp_22"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_27"
+            android:layout_marginTop="@dimen/dp_17"
+            android:layout_marginEnd="@dimen/dp_27"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:text="@string/confirm_age_explanation"
+            android:textColor="#B2BCC8"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_text" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_bt_option_1"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_60"
+            android:layout_marginTop="@dimen/dp_24"
+            android:background="@drawable/shape_accent_bt_bg"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:paddingStart="@dimen/dp_12"
+            android:paddingTop="@dimen/dp_4"
+            android:paddingEnd="@dimen/dp_12"
+            android:paddingBottom="@dimen/dp_4"
+            android:text="@string/age_x_and_below"
+            android:textColor="#F3F5F9"
+            android:textSize="@dimen/sp_18"
+            android:textStyle="bold"
+            app:autoSizeMaxTextSize="@dimen/sp_18"
+            app:autoSizeMinTextSize="@dimen/sp_11"
+            app:autoSizeTextType="uniform"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_content"
+            app:layout_constraintWidth_percent="0.72" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_bt_option_2"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_60"
+            android:layout_marginTop="@dimen/dp_16"
+            android:background="@drawable/shape_accent_bt_bg"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:paddingStart="@dimen/dp_12"
+            android:paddingTop="@dimen/dp_4"
+            android:paddingEnd="@dimen/dp_12"
+            android:paddingBottom="@dimen/dp_4"
+            android:text="@string/age_between_x_to_x"
+            android:textColor="#F3F5F9"
+            android:textSize="@dimen/sp_18"
+            android:textStyle="bold"
+            app:autoSizeMaxTextSize="@dimen/sp_18"
+            app:autoSizeMinTextSize="@dimen/sp_11"
+            app:autoSizeTextType="uniform"
+            app:layout_constraintEnd_toEndOf="@id/tv_bt_option_1"
+            app:layout_constraintStart_toStartOf="@id/tv_bt_option_1"
+            app:layout_constraintTop_toBottomOf="@id/tv_bt_option_1" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_bt_option_3"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_60"
+            android:layout_marginTop="@dimen/dp_16"
+            android:background="@drawable/shape_accent_bt_bg"
+            android:fontFamily="@font/font_english"
+            android:gravity="center"
+            android:paddingStart="@dimen/dp_12"
+            android:paddingTop="@dimen/dp_4"
+            android:paddingEnd="@dimen/dp_12"
+            android:paddingBottom="@dimen/dp_4"
+            android:text="@string/age_x_and_above"
+            android:textColor="#F3F5F9"
+            android:textSize="@dimen/sp_18"
+            android:textStyle="bold"
+            app:autoSizeMaxTextSize="@dimen/sp_18"
+            app:autoSizeMinTextSize="@dimen/sp_11"
+            app:autoSizeTextType="uniform"
+            app:layout_constraintEnd_toEndOf="@id/tv_bt_option_1"
+            app:layout_constraintStart_toStartOf="@id/tv_bt_option_1"
+            app:layout_constraintTop_toBottomOf="@id/tv_bt_option_2" />
+
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_48"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_bt_option_3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.example.forkmathgame.view.AnimImageView
+        android:id="@+id/aiv_top"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="260:184"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.4"
+        app:srcCompat="@drawable/pic_anim_bottom_dialog_dog_open_eyes" />
+
+    <Space
+        android:id="@+id/space_anchor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/aiv_top"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/aiv_top"
+        app:layout_constraintVertical_bias="0.878" />
+</androidx.constraintlayout.widget.ConstraintLayout>

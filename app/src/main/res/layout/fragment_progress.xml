@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".page.home.ProgressFragment">
+
+ <androidx.constraintlayout.widget.ConstraintLayout
+     android:id="@+id/cl_toolbar"
+     android:layout_width="0dp"
+     android:layout_height="@dimen/dp_64"
+     android:background="#FFFFFF"
+     app:layout_constraintEnd_toEndOf="parent"
+     app:layout_constraintStart_toStartOf="parent"
+     app:layout_constraintTop_toTopOf="parent">
+
+   <androidx.appcompat.widget.AppCompatTextView
+       android:id="@+id/tv_title"
+       android:layout_width="0dp"
+       android:layout_height="0dp"
+       android:layout_marginStart="@dimen/dp_20"
+       android:layout_marginEnd="@dimen/dp_8"
+       android:fontFamily="@font/font_english"
+       android:gravity="start|center_vertical"
+       android:lines="1"
+       android:text="@string/math_game_app_name"
+       android:textColor="#2E2F30"
+       android:textSize="@dimen/sp_20"
+       android:textStyle="bold"
+       app:autoSizeMaxTextSize="@dimen/sp_20"
+       app:autoSizeMinTextSize="@dimen/sp_11"
+       app:autoSizeTextType="uniform"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toStartOf="@id/iv_crown"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toTopOf="parent" />
+
+   <androidx.appcompat.widget.AppCompatImageView
+       android:id="@+id/iv_crown"
+       android:layout_width="@dimen/dp_34"
+       android:layout_height="@dimen/dp_28"
+       android:layout_marginEnd="@dimen/dp_8"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toStartOf="@id/tv_crown_count"
+       app:layout_constraintTop_toTopOf="parent"
+       app:srcCompat="@drawable/vector_ic_crown" />
+
+   <androidx.appcompat.widget.AppCompatTextView
+       android:id="@+id/tv_crown_count"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_marginEnd="@dimen/dp_26"
+       android:fontFamily="@font/font_num"
+       android:gravity="center"
+       android:textColor="#FFAE39"
+       android:textSize="@dimen/sp_20"
+       android:textStyle="bold"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toStartOf="@id/iv_hp"
+       app:layout_constraintTop_toTopOf="parent"
+       tools:text="0" />
+
+   <androidx.appcompat.widget.AppCompatImageView
+       android:id="@+id/iv_hp"
+       android:layout_width="@dimen/dp_30"
+       android:layout_height="@dimen/dp_30"
+       android:layout_marginEnd="@dimen/dp_8"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toStartOf="@id/tv_hp_count"
+       app:layout_constraintTop_toTopOf="parent"
+       app:srcCompat="@drawable/vector_ic_heart_available" />
+
+   <androidx.appcompat.widget.AppCompatTextView
+       android:id="@+id/tv_hp_count"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_marginEnd="@dimen/dp_26"
+       android:fontFamily="@font/font_num"
+       android:gravity="center"
+       android:textColor="#FB4628"
+       android:textSize="@dimen/sp_20"
+       android:textStyle="bold"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintTop_toTopOf="parent"
+       tools:text="0" />
+
+   <View
+       android:id="@+id/view_hp_click_help"
+       android:layout_width="0dp"
+       android:layout_height="0dp"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="@id/tv_hp_count"
+       app:layout_constraintStart_toStartOf="@id/iv_hp"
+       app:layout_constraintTop_toTopOf="parent" />
+
+   <ProgressBar
+       android:id="@+id/progress_bar"
+       style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+       android:layout_width="0dp"
+       android:layout_height="@dimen/dp_8"
+       android:indeterminate="false"
+       android:max="16"
+       android:progress="0"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintStart_toStartOf="parent" />
+
+ </androidx.constraintlayout.widget.ConstraintLayout>
+
+ <View
+     android:id="@+id/view_top_gap"
+     android:layout_width="0dp"
+     android:layout_height="@dimen/dp_3"
+     android:background="#E9ECF1"
+     app:layout_constraintEnd_toEndOf="parent"
+     app:layout_constraintStart_toStartOf="parent"
+     app:layout_constraintTop_toBottomOf="@id/cl_toolbar" />
+
+ <ScrollView
+     android:id="@+id/sv_root"
+     android:layout_width="0dp"
+     android:layout_height="0dp"
+     android:background="#EFF2F8"
+     app:layout_constraintBottom_toBottomOf="parent"
+     app:layout_constraintEnd_toEndOf="parent"
+     app:layout_constraintStart_toStartOf="parent"
+     app:layout_constraintTop_toBottomOf="@id/view_top_gap">
+
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@+id/cl_root"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:paddingBottom="@dimen/dp_40">
+
+   <LinearLayout
+       android:id="@+id/ll_root"
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:orientation="vertical"
+       android:paddingTop="@dimen/dp_16"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toTopOf="parent" >
+       <include
+           layout="@layout/layout_math_set_group_6"/>
+   </LinearLayout>
+
+   <androidx.appcompat.widget.AppCompatImageView
+       android:id="@+id/iv_bottom_more"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:visibility="gone"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toBottomOf="@id/ll_root"
+       app:srcCompat="@drawable/pic_ic_achieve_continuous_punch" />
+
+   <androidx.appcompat.widget.AppCompatTextView
+       android:id="@+id/tv_bottom_more"
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_marginStart="@dimen/dp_16"
+       android:layout_marginEnd="@dimen/dp_16"
+       android:fontFamily="@font/font_english"
+       android:gravity="center"
+       android:text="@string/for_more_courses_please_look_forward_to"
+       android:textColor="#2E2F30"
+       android:textSize="@dimen/sp_16"
+       android:visibility="gone"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toBottomOf="@id/iv_bottom_more" />
+
+   <LinearLayout
+       android:id="@+id/ll_pop_dialog"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_marginTop="@dimen/dp_8"
+       android:background="@drawable/pic_bg_progress_right_dialog"
+       android:elevation="@dimen/dp_8"
+       android:orientation="vertical"
+       android:outlineSpotShadowColor="#50000000"
+       android:visibility="gone"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toTopOf="parent"
+       tools:visibility="gone">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_pop_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginStart="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_28"
+        android:layout_marginEnd="@dimen/dp_16"
+        android:fontFamily="@font/font_english"
+        android:gravity="center"
+        android:text="@string/are_you_ready"
+        android:textColor="#2E2F30"
+        android:textSize="@dimen/sp_18" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_pop_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginStart="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_8"
+        android:layout_marginEnd="@dimen/dp_16"
+        android:fontFamily="@font/font_english"
+        android:gravity="center"
+        android:text="@string/complete_test_hint"
+        android:textColor="#858E99"
+        android:textSize="@dimen/sp_13"
+        tools:visibility="gone" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_bt_pop_action"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_46"
+        android:layout_marginStart="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_16"
+        android:layout_marginEnd="@dimen/dp_16"
+        android:layout_marginBottom="@dimen/dp_16"
+        android:background="@drawable/shape_guide_accent_bt_bg"
+        android:gravity="center"
+        android:paddingStart="@dimen/dp_12"
+        android:paddingTop="@dimen/dp_4"
+        android:paddingEnd="@dimen/dp_12"
+        android:paddingBottom="@dimen/dp_4"
+        android:text="@string/start"
+        android:textColor="#F3F5F9"
+        android:textSize="@dimen/sp_20"
+        android:textStyle="bold"
+        app:autoSizeMaxTextSize="@dimen/sp_20"
+        app:autoSizeMinTextSize="@dimen/sp_11"
+        app:autoSizeTextType="uniform" />
+   </LinearLayout>
+
+  </androidx.constraintlayout.widget.ConstraintLayout>
+ </ScrollView>
+
+ <View
+     android:id="@+id/view_toast_bg"
+     android:layout_width="0dp"
+     android:layout_height="0dp"
+     android:alpha="0.2"
+     android:background="#000000"
+     android:clickable="true"
+     android:focusable="true"
+     android:visibility="gone"
+     app:layout_constraintBottom_toBottomOf="parent"
+     app:layout_constraintEnd_toEndOf="parent"
+     app:layout_constraintStart_toStartOf="parent"
+     app:layout_constraintTop_toBottomOf="@id/cl_toolbar"
+     tools:visibility="gone" />
+
+    <include
+        android:id="@+id/layout_hp_explanation_toast"
+        layout="@layout/layout_progress_hp_explanation_toast"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cl_toolbar"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

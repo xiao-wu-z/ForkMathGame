@@ -1,0 +1,39 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+buildscript {
+    ext {
+        // 注意：AGP 9.x 对 Kotlin 版本有要求，建议至少升到 2.0 以上
+        // 如果升级 Kotlin 后项目编译报错，可以再退回到兼容版本
+        kotlin_version = "2.0.21"
+    }
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+    dependencies {
+        // 适配 Gradle 9.6 的最低 AGP 版本
+        classpath 'com.android.tools.build:gradle:9.4.0'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        // 以下 Firebase 插件在 AGP 9.x 下大概率也需要升级，这里保留旧版本供参考
+        // 如果报错，需要根据官方文档更新到与 AGP 9.x 兼容的版本
+        classpath 'com.google.gms:google-services:4.4.2'
+        classpath 'com.google.firebase:firebase-crashlytics-gradle:3.0.2'
+        classpath 'com.google.firebase:firebase-appdistribution-gradle:4.2.0'
+    }
+}
+
+allprojects {
+    ext {
+        bundleFile = rootProject.file("bundle.txt")
+        isBundleFileExist = bundleFile.exists()
+    }
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+}
+
+tasks.register('clean', Delete) {
+    delete rootProject.layout.buildDirectory
+}
